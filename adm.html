@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração — EcoBairro</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <h1>
+            <span class="material-icons icone" aria-hidden="true">recycling</span>
+            EcoBairro
+        </h1>
+
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="cadastro.html">Cadastre-se</a>
+            <a href="login.html">Entrar</a>
+            <a href="adm.html" aria-current="page">Adm</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="administracao">
+            <h2>Administração de usuários</h2>
+            <p>Cadastre e consulte os usuários do EcoBairro.</p>
+            <p class="aviso">
+                Os registros ficam salvos somente neste navegador.
+                Utilize dados fictícios para testar.
+            </p>
+
+            <form id="formulario-usuario">
+                <label for="nome">Nome do usuário</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required>
+
+                <div class="acoes-formulario">
+                    <button type="submit">Cadastrar</button>
+                    <button type="button" id="limpar-campos">
+                        Limpar campos
+                    </button>
+                </div>
+            </form>
+
+            <h3>Usuários cadastrados</h3>
+
+            <label for="pesquisa">Pesquisar pelo nome</label>
+            <input type="search" id="pesquisa"
+                   placeholder="Digite o nome ou parte dele">
+
+            <div class="acoes-lista">
+                <button type="button" id="pesquisar">Pesquisar</button>
+                <button type="button" id="excluir-todos">
+                    Excluir todos
+                </button>
+            </div>
+
+            <p id="mensagem" role="status" aria-live="polite">
+                Nenhum usuário cadastrado.
+            </p>
+
+            <ul id="lista-usuarios"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>EcoBairro — Projeto acadêmico sobre consumo e produção responsáveis.</p>
+
+        <nav aria-label="Informações do autor">
+            <a href="curriculo/index.html">Currículo do desenvolvedor</a>
+        </nav>
+    </footer>
+
+    <script src="js/adm.js"></script>
+</body>
+</html>

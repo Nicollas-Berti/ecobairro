@@ -179,3 +179,87 @@ a:focus-visible {
 footer {
     text-align: center;
 }
+
+/* Página de administração */
+
+.administracao {
+    max-width: 850px;
+    margin: 0 auto 24px;
+}
+
+.administracao h2 {
+    margin-top: 0;
+    color: #1f5c42;
+}
+
+.administracao h3 {
+    margin-top: 28px;
+}
+
+#formulario-usuario {
+    margin-top: 24px;
+}
+
+.acoes-formulario,
+.acoes-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.administracao button {
+    margin-top: 0;
+}
+
+#limpar-campos {
+    background-color: #e6ece7;
+    color: #25382e;
+}
+
+#limpar-campos:hover {
+    background-color: #d4dfd6;
+}
+
+#pesquisa {
+    display: block;
+    margin-top: 8px;
+}
+
+#excluir-todos,
+.botao-excluir {
+    background-color: #9f2f2f;
+}
+
+#excluir-todos:hover,
+.botao-excluir:hover {
+    background-color: #7f2525;
+}
+
+#mensagem {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #1f5c42;
+}
+
+#lista-usuarios {
+    margin-top: 20px;
+    padding-left: 24px;
+}
+
+#lista-usuarios li {
+    margin-bottom: 12px;
+    padding: 16px;
+    background-color: #f3f5ef;
+    border-left: 4px solid #1f5c42;
+    border-radius: 6px;
+    overflow-wrap: break-word;
+}
+
+#lista-usuarios li span {
+    display: block;
+}
+
+#lista-usuarios .botao-excluir {
+    margin-top: 10px;
+}
